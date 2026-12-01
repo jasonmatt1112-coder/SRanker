@@ -661,3 +661,21 @@ date,ticker,time,action,price,reason
 2026-11-27,LRCX,12:59:00,SELL,192.5837,Market closed
 2026-11-27,BE,11:47:00,BUY,162.5612,"Breakout confirmed above the opening range, VWAP and momentum agree"
 2026-11-27,BE,12:41:00,SELL,160.5197,Stop-loss hit
+2026-11-30,DELL,09:49:00,BUY,335.6778,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-11-30,DELL,10:00:00,SELL,330.1149,Stop-loss hit
+2026-11-30,MU,11:58:00,BUY,693.5666,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-11-30,MU,15:50:00,SELL,693.5431,Trailing stop hit (gains locked in)
+2026-11-30,COHR,10:41:00,BUY,238.9144,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-11-30,COHR,11:37:00,SELL,242.0139,Trailing stop hit (gains locked in)
+2026-11-30,COHR,11:57:00,BUY,244.6523,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-11-30,COHR,15:21:00,SELL,241.3443,Stop-loss hit
+2026-11-30,BE,12:59:00,BUY,178.7793,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-11-30,BE,13:28:00,SELL,176.2718,Stop-loss hit
+2026-11-30,CIEN,11:15:00,BUY,277.3986,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-11-30,CIEN,14:20:00,SELL,275.4122,Trend broke: below VWAP with falling momentum
+2026-11-30,TER,09:47:00,BUY,233.6568,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-11-30,TER,10:01:00,SELL,234.2728,Trailing stop hit (gains locked in)
+2026-11-30,TER,10:21:00,BUY,236.8334,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-11-30,TER,10:30:00,SELL,233.5232,Stop-loss hit
+2026-11-30,TER,10:42:00,BUY,236.3181,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-11-30,TER,11:39:00,SELL,237.4112,Trailing stop hit (gains locked in)
