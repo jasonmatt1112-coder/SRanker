@@ -715,3 +715,89 @@ date,ticker,time,action,price,reason
 2026-12-01,LITE,10:04:00,SELL,570.1598,Stop-loss hit
 2026-12-01,LITE,10:33:00,BUY,573.3365,"Breakout confirmed above the opening range, VWAP and momentum agree"
 2026-12-01,LITE,15:41:00,SELL,582.3137,Trailing stop hit (gains locked in)
+2026-12-02,BE,09:49:00,BUY,222.9564,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-02,BE,10:24:00,SELL,219.4052,Stop-loss hit
+2026-12-02,BE,10:51:00,BUY,222.2861,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-02,BE,11:17:00,SELL,222.9984,Trailing stop hit (gains locked in)
+2026-12-02,BE,11:34:00,BUY,223.8319,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-02,BE,13:36:00,SELL,225.857,Trailing stop hit (gains locked in)
+2026-12-02,MRVL,09:52:00,BUY,154.1054,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-02,MRVL,09:58:00,SELL,151.2681,Stop-loss hit
+2026-12-02,MRVL,10:55:00,BUY,150.8097,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-02,MRVL,11:24:00,SELL,149.925,Trend broke: below VWAP with falling momentum
+2026-12-02,MRVL,12:19:00,BUY,152.2461,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-02,MRVL,15:56:00,SELL,154.1129,End of day: flat before the close
+2026-12-02,DELL,09:48:00,BUY,351.4256,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-02,DELL,10:01:00,SELL,354.1528,Trailing stop hit (gains locked in)
+2026-12-02,DELL,10:58:00,BUY,350.3651,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-02,DELL,11:04:00,SELL,349.5002,Trend broke: below VWAP with falling momentum
+2026-12-02,DELL,11:18:00,BUY,351.9224,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-02,DELL,15:56:00,SELL,358.4757,End of day: flat before the close
+2026-12-02,CIEN,09:52:00,BUY,295.8178,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-02,CIEN,10:01:00,SELL,291.5438,Stop-loss hit
+2026-12-02,CIEN,11:06:00,BUY,291.7258,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-02,CIEN,11:19:00,SELL,289.4452,Trend broke: below VWAP with falling momentum
+2026-12-02,CIEN,12:02:00,BUY,292.5562,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-02,CIEN,15:31:00,SELL,294.4027,Trailing stop hit (gains locked in)
+2026-12-02,MU,09:49:00,BUY,740.2199,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-02,MU,10:00:00,SELL,746.7914,Trailing stop hit (gains locked in)
+2026-12-02,MU,11:15:00,BUY,734.7572,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-02,MU,11:21:00,SELL,731.9704,Trend broke: below VWAP with falling momentum
+2026-12-02,MU,12:26:00,BUY,734.1569,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-02,MU,13:03:00,SELL,731.4441,Trend broke: below VWAP with falling momentum
+2026-12-02,HPE,09:51:00,BUY,46.9134,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-02,HPE,10:16:00,SELL,46.3368,Stop-loss hit
+2026-12-02,NTAP,09:49:00,BUY,174.4222,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-02,NTAP,10:02:00,SELL,172.004,Stop-loss hit
+2026-12-02,COHR,15:26:00,BUY,263.1915,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-02,COHR,15:56:00,SELL,261.2243,End of day: flat before the close
+2026-12-02,VRT,09:49:00,BUY,204.2621,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-02,VRT,10:19:00,SELL,201.5592,Stop-loss hit
+2026-12-02,VRT,15:07:00,BUY,203.7118,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-02,VRT,15:56:00,SELL,203.3883,End of day: flat before the close
+2026-12-02,LITE,09:52:00,BUY,591.8158,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-02,LITE,09:58:00,SELL,583.5881,Stop-loss hit
+2026-12-02,LITE,12:28:00,BUY,587.8538,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-02,LITE,15:56:00,SELL,587.0863,End of day: flat before the close
+2026-12-03,MRVL,09:57:00,BUY,162.7813,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-03,MRVL,10:39:00,SELL,160.4297,Stop-loss hit
+2026-12-03,MRVL,10:56:00,BUY,163.1966,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-03,MRVL,11:15:00,SELL,163.2883,Trailing stop hit (gains locked in)
+2026-12-03,MRVL,11:42:00,BUY,163.4017,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-03,MRVL,13:20:00,SELL,161.3293,Stop-loss hit
+2026-12-03,DELL,11:24:00,BUY,383.9219,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-03,DELL,13:37:00,SELL,378.6706,Stop-loss hit
+2026-12-03,SWKS,09:56:00,BUY,78.2591,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-03,SWKS,15:56:00,SELL,81.954,End of day: flat before the close
+2026-12-03,MU,10:32:00,BUY,759.5796,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-03,MU,10:39:00,SELL,749.1851,Stop-loss hit
+2026-12-03,MU,10:56:00,BUY,758.9693,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-03,MU,13:16:00,SELL,763.3992,Trailing stop hit (gains locked in)
+2026-12-03,MU,13:57:00,BUY,760.1299,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-03,MU,14:03:00,SELL,756.9413,Trend broke: below VWAP with falling momentum
+2026-12-03,BE,12:51:00,BUY,234.057,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-03,BE,13:16:00,SELL,230.8445,Stop-loss hit
+2026-12-03,OKTA,10:55:00,BUY,242.8714,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-03,OKTA,12:52:00,SELL,239.5302,Stop-loss hit
+2026-12-03,LITE,09:57:00,BUY,627.095,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-03,LITE,10:02:00,SELL,618.6555,Stop-loss hit
+2026-12-03,LITE,10:30:00,BUY,626.5031,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-03,LITE,10:39:00,SELL,616.3317,Stop-loss hit
+2026-12-03,LITE,10:55:00,BUY,626.9733,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-03,LITE,11:19:00,SELL,626.2367,Trailing stop hit (gains locked in)
+2026-12-03,NTAP,09:57:00,BUY,172.6263,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-03,NTAP,13:02:00,SELL,177.4212,Trailing stop hit (gains locked in)
+2026-12-03,NTAP,13:40:00,BUY,175.938,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-03,NTAP,14:28:00,SELL,173.903,Trend broke: below VWAP with falling momentum
+2026-12-03,NTAP,14:56:00,BUY,175.4527,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-03,NTAP,15:24:00,SELL,174.3128,Trend broke: below VWAP with falling momentum
+2026-12-03,P,10:01:00,BUY,117.2286,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-03,P,13:14:00,SELL,118.7906,Trailing stop hit (gains locked in)
+2026-12-03,P,13:50:00,BUY,119.1495,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-03,P,15:56:00,SELL,119.3903,End of day: flat before the close
+2026-12-03,HPE,10:59:00,BUY,47.6888,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-03,HPE,13:14:00,SELL,48.0859,Trailing stop hit (gains locked in)
+2026-12-03,HPE,14:21:00,BUY,48.084,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-03,HPE,14:27:00,SELL,47.966,Trend broke: below VWAP with falling momentum
+2026-12-03,HPE,14:44:00,BUY,48.1441,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-03,HPE,14:50:00,SELL,47.936,Trend broke: below VWAP with falling momentum
