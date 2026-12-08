@@ -823,3 +823,35 @@ date,ticker,time,action,price,reason
 2026-12-04,P,15:04:00,SELL,113.0634,Trend broke: below VWAP with falling momentum
 2026-12-04,BE,11:29:00,BUY,218.3391,"Breakout confirmed above the opening range, VWAP and momentum agree"
 2026-12-04,BE,14:59:00,SELL,215.5572,Stop-loss hit
+2026-12-07,DELL,12:14:00,BUY,335.5077,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-07,DELL,14:46:00,SELL,331.3242,Stop-loss hit
+2026-12-07,DELL,15:12:00,BUY,332.161,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-07,DELL,15:56:00,SELL,332.8535,End of day: flat before the close
+2026-12-07,AMD,10:25:00,BUY,430.0099,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-07,AMD,11:25:00,SELL,425.762,Trend broke: below VWAP with falling momentum
+2026-12-07,AMD,11:56:00,BUY,428.134,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-07,AMD,12:02:00,SELL,425.4222,Trend broke: below VWAP with falling momentum
+2026-12-07,AMD,12:14:00,BUY,429.4846,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-07,AMD,12:39:00,SELL,426.2767,Trend broke: below VWAP with falling momentum
+2026-12-07,ORCL,10:25:00,BUY,94.9575,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-07,ORCL,10:48:00,SELL,93.6233,Stop-loss hit
+2026-12-07,MU,10:25:00,BUY,675.2074,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-07,MU,11:29:00,SELL,666.4666,Stop-loss hit
+2026-12-07,MU,11:44:00,BUY,673.1025,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-07,MU,15:56:00,SELL,678.5606,End of day: flat before the close
+2026-12-07,COHR,09:47:00,BUY,232.4962,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-07,COHR,10:14:00,SELL,234.6726,Trailing stop hit (gains locked in)
+2026-12-07,COHR,10:26:00,BUY,240.7203,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-07,COHR,10:48:00,SELL,237.3413,Stop-loss hit
+2026-12-07,COHR,11:18:00,BUY,237.2686,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-07,COHR,14:42:00,SELL,237.6012,Trailing stop hit (gains locked in)
+2026-12-07,ON,12:45:00,BUY,64.3221,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-07,ON,13:02:00,SELL,63.8181,Trend broke: below VWAP with falling momentum
+2026-12-07,ON,15:17:00,BUY,63.932,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-07,ON,15:23:00,SELL,63.8231,Trend broke: below VWAP with falling momentum
+2026-12-07,MRVL,10:07:00,BUY,145.7178,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-07,MRVL,11:09:00,SELL,144.8975,Trend broke: below VWAP with falling momentum
+2026-12-07,MRVL,11:57:00,BUY,145.5727,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-07,MRVL,12:03:00,SELL,144.9275,Trend broke: below VWAP with falling momentum
+2026-12-07,MRVL,12:15:00,BUY,146.153,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-07,MRVL,15:56:00,SELL,146.4267,End of day: flat before the close
