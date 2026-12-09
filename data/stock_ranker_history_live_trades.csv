@@ -855,3 +855,31 @@ date,ticker,time,action,price,reason
 2026-12-07,MRVL,12:03:00,SELL,144.9275,Trend broke: below VWAP with falling momentum
 2026-12-07,MRVL,12:15:00,BUY,146.153,"Breakout confirmed above the opening range, VWAP and momentum agree"
 2026-12-07,MRVL,15:56:00,SELL,146.4267,End of day: flat before the close
+2026-12-08,DELL,11:44:00,BUY,339.1995,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-08,DELL,13:59:00,SELL,340.6096,Trailing stop hit (gains locked in)
+2026-12-08,DELL,14:11:00,BUY,342.4461,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-08,DELL,15:56:00,SELL,342.8585,End of day: flat before the close
+2026-12-08,APP,10:28:00,BUY,402.1618,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-08,APP,11:28:00,SELL,404.5176,Trailing stop hit (gains locked in)
+2026-12-08,APP,12:43:00,BUY,406.093,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-08,APP,13:21:00,SELL,396.6816,Stop-loss hit
+2026-12-08,APP,13:37:00,BUY,407.0634,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-08,APP,13:39:00,SELL,399.9757,Stop-loss hit
+2026-12-08,TSLA,09:47:00,BUY,361.6612,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-08,TSLA,09:59:00,SELL,357.1629,Stop-loss hit
+2026-12-08,TSLA,13:52:00,BUY,359.1984,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-08,TSLA,15:56:00,SELL,365.807,End of day: flat before the close
+2026-12-08,COIN,13:08:00,BUY,98.2791,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-08,COIN,15:56:00,SELL,98.7396,End of day: flat before the close
+2026-12-08,VRT,12:53:00,BUY,175.6278,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-08,VRT,15:56:00,SELL,178.8605,End of day: flat before the close
+2026-12-08,FTNT,09:47:00,BUY,179.0995,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-08,FTNT,13:41:00,SELL,183.6931,Trailing stop hit (gains locked in)
+2026-12-08,FTNT,14:15:00,BUY,182.9814,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-08,FTNT,15:56:00,SELL,185.4722,End of day: flat before the close
+2026-12-08,OKTA,09:47:00,BUY,224.5922,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-08,OKTA,09:59:00,SELL,227.3913,Trailing stop hit (gains locked in)
+2026-12-08,OKTA,10:18:00,BUY,230.5952,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-08,OKTA,10:35:00,SELL,227.811,Stop-loss hit
+2026-12-08,OKTA,10:59:00,BUY,229.2846,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-08,OKTA,12:18:00,SELL,228.7156,Trailing stop hit (gains locked in)
