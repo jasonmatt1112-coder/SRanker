@@ -1021,3 +1021,43 @@ date,ticker,time,action,price,reason
 2026-12-16,DELL,15:56:00,SELL,323.0784,End of day: flat before the close
 2026-12-16,WDC,13:47:00,BUY,337.3586,"Breakout confirmed above the opening range, VWAP and momentum agree"
 2026-12-16,WDC,15:56:00,SELL,346.6466,End of day: flat before the close
+2026-12-17,AMD,09:47:00,BUY,487.2635,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-17,AMD,15:56:00,SELL,506.5366,End of day: flat before the close
+2026-12-17,MU,10:15:00,BUY,830.7151,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-17,MU,10:38:00,SELL,823.1183,Trend broke: below VWAP with falling momentum
+2026-12-17,MU,11:02:00,BUY,830.2948,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-17,MU,15:51:00,SELL,835.532,Trailing stop hit (gains locked in)
+2026-12-17,SNDK,11:13:00,BUY,95.8929,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-17,SNDK,12:20:00,SELL,97.1314,Trailing stop hit (gains locked in)
+2026-12-17,SNDK,13:19:00,BUY,97.954,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-17,SNDK,14:10:00,SELL,96.8865,Trend broke: below VWAP with falling momentum
+2026-12-17,MPWR,09:58:00,BUY,1476.9881,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-17,MPWR,15:56:00,SELL,1536.8012,End of day: flat before the close
+2026-12-17,FLEX,10:17:00,BUY,85.8679,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-17,FLEX,10:39:00,SELL,84.9575,Trend broke: below VWAP with falling momentum
+2026-12-17,FLEX,11:31:00,BUY,85.5878,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-17,FLEX,11:47:00,SELL,85.0724,Trend broke: below VWAP with falling momentum
+2026-12-17,FLEX,12:29:00,BUY,85.8429,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-17,FLEX,15:52:00,SELL,86.6766,Trailing stop hit (gains locked in)
+2026-12-17,CIEN,09:52:00,BUY,295.6377,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-17,CIEN,10:37:00,SELL,293.4732,Trend broke: below VWAP with falling momentum
+2026-12-17,CIEN,11:17:00,BUY,295.7478,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-17,CIEN,12:03:00,SELL,294.4927,Trend broke: below VWAP with falling momentum
+2026-12-17,CIEN,13:55:00,BUY,295.9979,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-17,CIEN,15:50:00,SELL,296.9515,Trailing stop hit (gains locked in)
+2026-12-17,DELL,10:49:00,BUY,349.1445,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-17,DELL,12:18:00,SELL,348.0859,Trend broke: below VWAP with falling momentum
+2026-12-17,DELL,12:31:00,BUY,349.5447,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-17,DELL,13:12:00,SELL,348.4657,Trend broke: below VWAP with falling momentum
+2026-12-17,DELL,13:28:00,BUY,349.3046,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-17,DELL,13:37:00,SELL,348.6756,Trend broke: below VWAP with falling momentum
+2026-12-17,FFIV,11:06:00,BUY,443.3216,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-17,FFIV,11:13:00,SELL,442.3137,Trend broke: below VWAP with falling momentum
+2026-12-17,FFIV,11:26:00,BUY,446.0329,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-17,FFIV,13:36:00,SELL,443.778,Trend broke: below VWAP with falling momentum
+2026-12-17,FFIV,14:01:00,BUY,445.6077,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-17,FFIV,14:09:00,SELL,444.4277,Trend broke: below VWAP with falling momentum
+2026-12-17,TER,11:17:00,BUY,254.2421,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-17,TER,15:09:00,SELL,252.7236,Trend broke: below VWAP with falling momentum
+2026-12-17,TER,15:21:00,BUY,254.9124,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-17,TER,15:48:00,SELL,252.7536,Trend broke: below VWAP with falling momentum
