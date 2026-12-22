@@ -1061,3 +1061,35 @@ date,ticker,time,action,price,reason
 2026-12-17,TER,15:09:00,SELL,252.7236,Trend broke: below VWAP with falling momentum
 2026-12-17,TER,15:21:00,BUY,254.9124,"Breakout confirmed above the opening range, VWAP and momentum agree"
 2026-12-17,TER,15:48:00,SELL,252.7536,Trend broke: below VWAP with falling momentum
+2026-12-18,MU,13:23:00,BUY,806.4931,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-18,MU,15:56:00,SELL,808.1058,End of day: flat before the close
+2026-12-18,MRNA,11:33:00,BUY,240.3787,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-18,MRNA,12:03:00,SELL,244.1678,Trailing stop hit (gains locked in)
+2026-12-18,MRNA,13:12:00,BUY,245.9229,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-18,MRNA,14:27:00,SELL,240.8207,Stop-loss hit
+2026-12-18,MPWR,12:03:00,BUY,1539.6294,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-18,MPWR,15:56:00,SELL,1534.9172,End of day: flat before the close
+2026-12-18,AMD,11:49:00,BUY,508.4041,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-18,AMD,15:56:00,SELL,511.1143,End of day: flat before the close
+2026-12-18,CIEN,10:49:00,BUY,293.6478,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-18,CIEN,10:55:00,SELL,291.3543,Trend broke: below VWAP with falling momentum
+2026-12-18,CIEN,11:42:00,BUY,293.7147,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-18,CIEN,13:09:00,SELL,295.1573,Trend broke: below VWAP with falling momentum
+2026-12-18,STX,13:35:00,BUY,612.7912,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-18,STX,14:10:00,SELL,607.5261,Trend broke: below VWAP with falling momentum
+2026-12-18,COHR,11:48:00,BUY,293.3466,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-18,COHR,15:56:00,SELL,294.2128,End of day: flat before the close
+2026-12-21,TXN,10:44:00,BUY,295.8879,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-21,TXN,11:16:00,SELL,295.1124,Trend broke: below VWAP with falling momentum
+2026-12-21,TXN,14:49:00,BUY,296.3631,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-21,TXN,15:56:00,SELL,296.4467,End of day: flat before the close
+2026-12-21,MU,12:26:00,BUY,796.7232,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-21,MU,13:01:00,SELL,794.9223,Trend broke: below VWAP with falling momentum
+2026-12-21,MU,13:23:00,BUY,796.2329,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-21,MU,13:29:00,SELL,792.0837,Trend broke: below VWAP with falling momentum
+2026-12-21,FTNT,12:00:00,BUY,194.097,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-21,FTNT,15:56:00,SELL,195.0924,End of day: flat before the close
+2026-12-21,DELL,13:13:00,BUY,351.4857,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-21,DELL,13:30:00,SELL,350.5546,Trend broke: below VWAP with falling momentum
+2026-12-21,FLEX,14:55:00,BUY,87.1786,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-21,FLEX,15:17:00,SELL,86.9065,Trend broke: below VWAP with falling momentum
