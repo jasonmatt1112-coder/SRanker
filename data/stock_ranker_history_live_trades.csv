@@ -1153,3 +1153,21 @@ date,ticker,time,action,price,reason
 2026-12-23,INTC,10:21:00,SELL,55.8621,Trend broke: below VWAP with falling momentum
 2026-12-23,INTC,10:48:00,BUY,56.3231,"Breakout confirmed above the opening range, VWAP and momentum agree"
 2026-12-23,INTC,15:56:00,SELL,58.3108,End of day: flat before the close
+2026-12-24,COHR,09:54:00,BUY,260.07,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-24,COHR,12:24:00,SELL,259.1799,Trend broke: below VWAP with falling momentum
+2026-12-24,FLEX,10:34:00,BUY,85.2526,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-24,FLEX,10:49:00,SELL,84.8925,Trend broke: below VWAP with falling momentum
+2026-12-24,FLEX,11:05:00,BUY,85.4127,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-24,FLEX,12:44:00,SELL,85.1274,Trend broke: below VWAP with falling momentum
+2026-12-24,SMCI,09:48:00,BUY,27.984,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-24,SMCI,11:32:00,SELL,27.8711,Trend broke: below VWAP with falling momentum
+2026-12-24,SMCI,12:01:00,BUY,27.9948,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-24,SMCI,12:13:00,SELL,27.8811,Trend broke: below VWAP with falling momentum
+2026-12-24,AMD,09:50:00,BUY,489.4246,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-24,AMD,11:23:00,SELL,487.9409,Trend broke: below VWAP with falling momentum
+2026-12-24,INTC,09:58:00,BUY,58.1201,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-24,INTC,10:31:00,SELL,57.691,Trend broke: below VWAP with falling momentum
+2026-12-24,MPWR,09:55:00,BUY,1464.822,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-24,MPWR,10:21:00,SELL,1454.2925,Trend broke: below VWAP with falling momentum
+2026-12-24,MPWR,12:02:00,BUY,1458.5089,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-24,MPWR,12:11:00,SELL,1453.7627,Trend broke: below VWAP with falling momentum
