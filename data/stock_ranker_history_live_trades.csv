@@ -1199,3 +1199,13 @@ date,ticker,time,action,price,reason
 2026-12-28,AXON,15:43:00,SELL,431.3942,Trend broke: below VWAP with falling momentum
 2026-12-28,INTC,10:14:00,BUY,57.1986,"Breakout confirmed above the opening range, VWAP and momentum agree"
 2026-12-28,INTC,15:56:00,SELL,58.3958,End of day: flat before the close
+2026-12-29,TER,10:41:00,BUY,222.5612,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-29,TER,10:47:00,SELL,221.3943,Trend broke: below VWAP with falling momentum
+2026-12-29,SNDK,14:19:00,BUY,86.7183,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-29,SNDK,14:35:00,SELL,86.4168,Trend broke: below VWAP with falling momentum
+2026-12-29,MRNA,10:41:00,BUY,245.3626,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-29,MRNA,14:34:00,SELL,249.0904,Trailing stop hit (gains locked in)
+2026-12-29,MRNA,14:50:00,BUY,249.9749,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-29,MRNA,15:55:00,SELL,249.865,Trailing stop hit (gains locked in)
+2026-12-29,MPWR,12:17:00,BUY,1432.781,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-29,MPWR,13:21:00,SELL,1427.6058,Trend broke: below VWAP with falling momentum
