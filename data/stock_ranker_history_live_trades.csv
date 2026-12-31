@@ -1209,3 +1209,11 @@ date,ticker,time,action,price,reason
 2026-12-29,MRNA,15:55:00,SELL,249.865,Trailing stop hit (gains locked in)
 2026-12-29,MPWR,12:17:00,BUY,1432.781,"Breakout confirmed above the opening range, VWAP and momentum agree"
 2026-12-29,MPWR,13:21:00,SELL,1427.6058,Trend broke: below VWAP with falling momentum
+2026-12-30,FLEX,09:53:00,BUY,88.4292,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-30,FLEX,10:06:00,SELL,88.2808,Trend broke: below VWAP with falling momentum
+2026-12-30,FLEX,12:17:00,BUY,88.4942,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-30,FLEX,12:44:00,SELL,87.976,Trend broke: below VWAP with falling momentum
+2026-12-30,RDDT,15:21:00,BUY,107.1936,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-30,RDDT,15:56:00,SELL,107.3963,End of day: flat before the close
+2026-12-30,BE,09:50:00,BUY,215.8579,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-30,BE,10:15:00,SELL,212.7536,Stop-loss hit
