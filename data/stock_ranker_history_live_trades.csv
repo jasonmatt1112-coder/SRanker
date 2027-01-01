@@ -1217,3 +1217,25 @@ date,ticker,time,action,price,reason
 2026-12-30,RDDT,15:56:00,SELL,107.3963,End of day: flat before the close
 2026-12-30,BE,09:50:00,BUY,215.8579,"Breakout confirmed above the opening range, VWAP and momentum agree"
 2026-12-30,BE,10:15:00,SELL,212.7536,Stop-loss hit
+2026-12-31,OKTA,09:57:00,BUY,257.4637,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-31,OKTA,10:07:00,SELL,254.2978,Stop-loss hit
+2026-12-31,FTNT,09:56:00,BUY,217.3086,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-31,FTNT,10:07:00,SELL,215.5122,Trend broke: below VWAP with falling momentum
+2026-12-31,FTNT,14:55:00,BUY,213.4467,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-31,FTNT,15:56:00,SELL,213.4882,End of day: flat before the close
+2026-12-31,CRWD,09:56:00,BUY,276.4732,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-31,CRWD,10:08:00,SELL,274.7026,Trend broke: below VWAP with falling momentum
+2026-12-31,FLEX,13:36:00,BUY,85.1526,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-31,FLEX,15:56:00,SELL,85.997,End of day: flat before the close
+2026-12-31,DDOG,09:48:00,BUY,208.3591,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-31,DDOG,10:07:00,SELL,206.3718,Trend broke: below VWAP with falling momentum
+2026-12-31,DDOG,15:31:00,BUY,201.7858,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-31,DDOG,15:51:00,SELL,200.2298,Trend broke: below VWAP with falling momentum
+2026-12-31,TPR,10:56:00,BUY,132.096,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-31,TPR,11:16:00,SELL,131.7491,Trend broke: below VWAP with falling momentum
+2026-12-31,TPR,14:49:00,BUY,132.2861,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-31,TPR,15:51:00,SELL,131.6691,Trend broke: below VWAP with falling momentum
+2026-12-31,LRCX,15:17:00,BUY,172.7063,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-31,LRCX,15:33:00,SELL,172.1339,Trend broke: below VWAP with falling momentum
+2026-12-31,MRNA,15:20:00,BUY,254.1121,"Breakout confirmed above the opening range, VWAP and momentum agree"
+2026-12-31,MRNA,15:56:00,SELL,254.7226,End of day: flat before the close
